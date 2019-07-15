@@ -60,8 +60,33 @@ cd ..
 pip install -e .
 cd ..
 
+git clone https://github.com/sixtrack/SixTrack
+cd SixTrack
+./cmake_six
+cd build/Sixtrack...
+```
+
+For sixtracklib:
+
+```
 git clone https://github.com/sixtrack/sixtracklib
 cd sixtracklib
+cp Settings.cmake.default Settings.cmake
+```
+
+Make sure in the Settings.cmake file to enable options:
+```
+option( SIXTRACKL_ENABLE_AUTOVECTORIZATION "Enable Autovectorization"     ON  )
+option( SIXTRACKL_ENABLE_OPENCL            "Enable OpenCL 1.x backend"    ON  )
+option( SIXTRACKL_ENABLE_CUDA              "Enable CUDA backend"          ON  )
+
+option( SIXTRACKL_BUILD_TOOLS            "Build sixtracklib tools"        ON  )
+option( SIXTRACKL_BUILD_EXAMPLES         "Build sixtracklib examples"     ON  )
+option( SIXTRACKL_ENABLE_PROGRAMM_TESTS  "Enable programmatic unit-tests" ON  )
+```
+After modifying the Settings.cmake file:
+
+```
 mkdir build
 cd build/
 cmake ..
