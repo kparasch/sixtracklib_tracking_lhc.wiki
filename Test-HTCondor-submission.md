@@ -56,6 +56,6 @@ Finally,
 ```
 condor_submit condor.sub
 ```
-When the job has finished, fig1.png and fig2.png should be in the directory.
+When the job has finished, fig1.png and fig2.png should be in the directory. (You can monitor your jobs with ```condor_q```
 
 
