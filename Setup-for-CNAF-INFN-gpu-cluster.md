@@ -68,7 +68,7 @@ pip install -e .
 cd ../../
 
 cd ..
-
+```
 ## First check
 
 The following should print the list of available GPUs.
