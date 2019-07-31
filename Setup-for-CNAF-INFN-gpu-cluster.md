@@ -1,6 +1,5 @@
 ```
 scl enable devtoolset-7 bash
-alias cmake="cmake3"
 ```
 
 Install miniconda3 locally (do not initialize)
