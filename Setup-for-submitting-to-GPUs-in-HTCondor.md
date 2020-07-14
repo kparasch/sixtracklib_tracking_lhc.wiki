@@ -38,17 +38,17 @@ pip install pycuda cupy
 mkdir packages
 cd packages
 
-git clone https://github.com/giadarol/pysixtrack
+git clone https://github.com/sixtrack/pysixtrack
 cd pysixtrack/
 pip install -e .
 cd ..
 
-git clone https://github.com/giadarol/sixtracktools
+git clone https://github.com/sixtrack/sixtracktools
 cd sixtracktools
 pip install -e .
 cd ..
 
-git clone https://github.com/giadarol/cobjects
+git clone https://github.com/sixtrack/cobjects
 cd cobjects
 pip install -e .
 cd ..
